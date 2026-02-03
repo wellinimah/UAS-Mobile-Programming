@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890902794772",
+    "project_id": "digitalwardrobe-ce326",
+    "storage_bucket": "digitalwardrobe-ce326.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890902794772:android:887b8fb1e60fd3f6df8d01",
+        "android_client_info": {
+          "package_name": "com.app.digitalwardrobe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuP6zL4aQvhK5pto5P-oW3CEn1s3rZ0dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
